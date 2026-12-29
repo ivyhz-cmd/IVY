@@ -21,7 +21,7 @@
 <b>Host:</b>        X670 AORUS ELITE AX
 <b>WM:</b>          Hyprland 0.56.2 (Wayland)
 <b>Editor:</b>      Neovim
-<b>Language(s):</b> C#
+<b>Language(s):</b> Python, C#
 <b>Currently:</b>   between worlds - 4%
 <b>Link:</b>        www.pinterest.com/Ivyhurts/between-worlds
 <b>Keyboard:</b>    wooting 80he
